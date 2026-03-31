@@ -1,0 +1,115 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "You Know When Grown-ups Tell You Everything's Going To Be Fine",
+      "createdDate": "2023-01-01",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk-WBMrmQGY5oD9bXcFZ_U5l3mFgB_ggXH3Q&s",
+      "content": "I'm the Doctor. Well, they call me the Doctor.",
+      "comments": [
+        {
+          "id": 1,
+          "userId": 2,
+          "comment": "You've swallowed a planet!",
+          "createdDate": "2021-06-14"
+        },
+        {
+          "id": 2,
+          "userId": 3,
+          "comment": "All I've got to do is pass as an ordinary human being",
+          "createdDate": "2021-09-06"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "I Hate Yogurt. It's Just Stuff With Bits In",
+      "createdDate": "2023-01-02",
+      "imageUrl": "https://en.wikipedia.org/wiki/Yogurt",
+      "content": "Content 2",
+      "comments": []
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "Bow Ties Are Cool",
+      "createdDate": "2023-01-03",
+      "imageUrl": "",
+      "content": "Content 3",
+      "comments": []
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "Stop Talking, Brain Thinking",
+      "createdDate": "2023-01-04",
+      "imageUrl": "",
+      "content": "Content 4",
+      "comments": []
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "title": "You Hit Me With A Cricket Bat",
+      "createdDate": "2023-01-05",
+      "imageUrl": "",
+      "content": "Content 5",
+      "comments": []
+    }
+  ],
+  "users": [],
+  "candidates": [
+    {
+      "id": 1,
+      "firstName": "Alice",
+      "lastName": "Martin",
+      "email": "alice.martin@example.com",
+      "job": "Développeuse Frontend",
+      "department": "Informatique",
+      "company": "Snapface Ltd",
+      "imageUrl": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    {
+      "id": 2,
+      "firstName": "Bob",
+      "lastName": "Dupont",
+      "email": "bob.dupont@example.com",
+      "job": "Développeur Backend",
+      "department": "Informatique",
+      "company": "WebAgency",
+      "imageUrl": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    {
+      "id": 3,
+      "firstName": "Claire",
+      "lastName": "Petit",
+      "email": "claire.petit@example.com",
+      "job": "Designer UI/UX",
+      "department": "Design",
+      "company": "CreativeStudio",
+      "imageUrl": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    {
+      "id": 4,
+      "firstName": "David",
+      "lastName": "Bernard",
+      "email": "david.bernard@example.com",
+      "job": "Chef de Projet",
+      "department": "Management",
+      "company": "ConsultingFirm",
+      "imageUrl": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    {
+      "id": 5,
+      "firstName": "Emma",
+      "lastName": "Leroy",
+      "email": "emma.leroy@example.com",
+      "job": "Data Scientist",
+      "department": "Data",
+      "company": "DataLab",
+      "imageUrl": "https://randomuser.me/api/portraits/women/5.jpg"
+    }
+  ]
+}

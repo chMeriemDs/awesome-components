@@ -1,0 +1,79 @@
+:host {
+  display: block;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+mat-card-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+mat-card-subtitle {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #512da8;
+}
+
+mat-form-field {
+  width: 45%;
+  &.full-width {
+    width: 100%;
+  }
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.form-card {
+  margin: 16px 0;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+mat-radio-group {
+  display: flex;
+  gap: 16px;
+  margin: 8px 0;
+}
+
+mat-card-actions {
+  text-align: center;
+  padding: 16px 0;
+
+  button {
+    width: 200px;
+    padding: 8px;
+  }
+}
+
+.main-form {
+  padding: 24px;
+  padding-bottom: 30px;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+}
+
+.loading {
+  position: absolute;
+  top: -10px;
+  bottom: -10px;
+  left: -10px;
+  right: -10px;
+  height: inherit;
+  z-index: 10;
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.error-text {
+  color: red;
+}

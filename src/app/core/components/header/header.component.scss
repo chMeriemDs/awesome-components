@@ -1,0 +1,26 @@
+mat-toolbar {
+  background-color: #512da8 !important; /* deep purple */
+  color: white !important;
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+
+    li {
+      margin-left: 16px;
+      display: inline-block;
+      margin-right: 20px;
+
+      a {
+        color: white;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

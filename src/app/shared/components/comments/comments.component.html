@@ -1,0 +1,19 @@
+<mat-form-field>
+  <input type="text" matInput placeholder="Laissez un commentaire..." [formControl]="commentCtrl">
+  <mat-error *ngIf="commentCtrl.invalid">Entrée non valable !</mat-error>
+</mat-form-field>
+<button mat-icon-button (click)="onLeaveComment()">
+  <mat-icon>send</mat-icon>
+</button>
+<mat-list *ngIf="comments.length" @list></mat-list>
+<h3>Commentaires</h3>
+<mat-list>
+ <mat-list-item *ngFor="let comment of comments; let i = index"
+               [@listItem]="animationStates[i]"
+                (mouseenter)="onListItemMouseEnter(i)"
+               (mouseleave)="onListItemMouseLeave(i)">
+    <span class="comment-text" mat-line>{{ comment.comment }}</span>
+<span class="comment-date" mat-line>{{ comment.createdDate | timeAgo }}</span>
+    <mat-divider></mat-divider>
+  </mat-list-item>
+</mat-list>
